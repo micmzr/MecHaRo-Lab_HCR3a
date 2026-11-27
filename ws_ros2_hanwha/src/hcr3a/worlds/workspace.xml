@@ -37,12 +37,12 @@
         <!-- PULA UKRYTYCH KLOCKÓW (Object Pool) -->
         <body name="pool_red_block" pos="-0.15 0.45 0.0">
             <joint name="joint_red" type="free"/>
-            <geom type="box" size="0.0125 0.0125 0.0125" mass="0.02" material="block_red_mat"/>
+            <geom type="box" size="0.0125 0.0125 0.0125" condim="4" friction="3 0.1 0.002" solref="0.005 1" solimp="0.95 0.99 0.001" mass="0.02" material="block_red_mat"/>
         </body>
 
         <body name="pool_blue_block" pos="-0.05 0.45 0.0">
             <joint name="joint_blue" type="free"/>
-            <geom type="box" size="0.0125 0.0125 0.0125" mass="0.02" material="block_blue_mat"/>
+            <geom type="box" size="0.0125 0.0125 0.0125" condim="4" friction="3 0.1 0.002" solref="0.005 1" solimp="0.95 0.99 0.001" mass="0.02" material="block_blue_mat"/>
         </body>
     </worldbody>
 </mujocoinclude>

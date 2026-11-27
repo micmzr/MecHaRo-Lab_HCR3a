@@ -22,7 +22,8 @@ setup(
     license='Apache License 2.0',
     entry_points={
         'console_scripts': [
-            'hello_moveit_py = hello_moveit_py.hello_moveit_py:main'
+            'hello_moveit_py = hello_moveit_py.hello_moveit_py:main',
+            'hello_mujoco = hello_moveit_py.hello_mujoco:main',
         ],
     },
 )

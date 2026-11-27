@@ -46,13 +46,13 @@
       </default>
 
       <actuator>
-        <position name="joint_1" joint="joint_1" kp="500" dampratio="1.0" ctrlrange="-6.2832 6.2832" />
-        <position name="joint_2" joint="joint_2" kp="500" dampratio="1.0" ctrlrange="-6.2832 6.2832" />
-        <position name="joint_3" joint="joint_3" kp="500" dampratio="2.0" ctrlrange="-2.7925 2.7925" />
-        <position name="joint_4" joint="joint_4" kp="500" dampratio="2.0" ctrlrange="-6.2832 6.2832" />
-        <position name="joint_5" joint="joint_5" kp="500" dampratio="2.0" ctrlrange="-6.2832 6.2832" />
-        <position name="joint_6" joint="joint_6" kp="500" dampratio="2.0" ctrlrange="-3.146 3.146" />
-        <position tendon="split" name="finger1" kp="100" dampratio="3.0" ctrlrange="-0.01 0.025" />
+        <position name="joint_1" joint="joint_1" kp="500" dampratio="1.5" ctrlrange="-6.2832 6.2832" />
+        <position name="joint_2" joint="joint_2" kp="400" dampratio="1.5" ctrlrange="-6.2832 6.2832" />
+        <position name="joint_3" joint="joint_3" kp="300" dampratio="1.5" ctrlrange="-2.7925 2.7925" />
+        <position name="joint_4" joint="joint_4" kp="100" dampratio="1.5" ctrlrange="-6.2832 6.2832" />
+        <position name="joint_5" joint="joint_5" kp="100" dampratio="1.5" ctrlrange="-6.2832 6.2832" />
+        <position name="joint_6" joint="joint_6" kp="100" dampratio="1.5" ctrlrange="-3.146 3.146" />
+        <position tendon="split" name="finger1" kp="200" dampratio="1.5" ctrlrange="-0.01 0.025" />
       </actuator>
 
       <tendon>
