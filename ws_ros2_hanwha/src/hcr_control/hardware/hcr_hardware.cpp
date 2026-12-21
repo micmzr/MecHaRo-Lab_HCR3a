@@ -87,7 +87,7 @@ CallbackReturn RobotSystem::on_init(const  hardware_interface::HardwareComponent
 
   #ifdef _WIN32
   timeBeginPeriod(1);
-  SetThreadPriority(GetCurrentThread(), THREAD_PRIORITY_HIGHEST);
+  SetThreadPriority(GetCurrentThread(), THREAD_PRIORITY_TIME_CRITICAL); // THREAD_PRIORITY_HIGHEST
 
   WSADATA wsaData;
   int result = WSAStartup(MAKEWORD(2, 2), &wsaData);
