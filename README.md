@@ -12,7 +12,7 @@ sudo apt install -y libasio-dev libcurlpp-dev
 git clone --recursive -b lyrical https://github.com/micmzr/MecHaRo-Lab_HCR3a.git
 cd MecHaRo-Lab_HCR3a/ws_ros2_hanwha
 rosdep install --ignore-src --from-path src/ -y --rosdistro $ROS_DISTRO
-colcon build
+colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
 source install/setup.bash
 ```
 
