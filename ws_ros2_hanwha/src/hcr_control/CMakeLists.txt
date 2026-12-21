@@ -59,7 +59,9 @@ target_link_libraries(
   hcr_control PUBLIC
   ${ALL_TARGET_DEPENDS}
 )
-
+if(WIN32)
+  target_link_libraries(hcr_control PRIVATE winmm)
+endif()
 # Causes the visibility macros to use dllexport rather than dllimport,
 # which is appropriate when building the dll but not consuming it.
 target_compile_definitions(${PROJECT_NAME} PRIVATE "HCR_CONTROL_BUILDING_DLL")

@@ -18,6 +18,11 @@
 #include <numbers>
 #include <chrono>
 
+#ifdef _WIN32
+#include <windows.h>
+#include <timeapi.h>
+#endif
+
 namespace hcr_control
 {
 
@@ -81,6 +86,9 @@ CallbackReturn RobotSystem::on_init(const  hardware_interface::HardwareComponent
   }
 
   #ifdef _WIN32
+  timeBeginPeriod(1);
+  SetThreadPriority(GetCurrentThread(), THREAD_PRIORITY_HIGHEST);
+
   WSADATA wsaData;
   int result = WSAStartup(MAKEWORD(2, 2), &wsaData);
   
@@ -237,6 +245,7 @@ CallbackReturn RobotSystem::on_init(const  hardware_interface::HardwareComponent
 CallbackReturn RobotSystem::on_shutdown([[maybe_unused]]const rclcpp_lifecycle::State & previous_state)
 {
 #ifdef _WIN32
+timeEndPeriod(1);
 closesocket(HCR);
 WSACleanup();
 #else
